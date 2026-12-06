@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>김형준 | 데이터 마케터</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="결제 서비스 출시와 이용 활성화를 맡아 온 마케터 김형준. 고객군을 나누고, 메시지를 보내고, 전환으로 확인합니다.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+:root{--g:#29624A;--gd:#102821;--cream:#F8F6F0;--pale:#E8EDDF;--line:#D7DDD2;--lime:#C8F454;--mute:#52635B}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--gd);font-family:Pretendard,'Apple SD Gothic Neo',sans-serif;word-break:keep-all;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 28px}
+nav{position:sticky;top:0;z-index:5;background:rgba(248,246,240,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;height:58px}
+nav b{letter-spacing:-.02em}
+nav .links a{margin-left:20px;text-decoration:none;font-size:14px;color:var(--mute)}
+nav .links a:hover{color:var(--g)}
+.hero{background:var(--gd);color:#fff;padding:84px 0 72px}
+.hero .wrap{display:grid;grid-template-columns:1fr 150px;gap:40px;align-items:start}
+.kicker{color:var(--lime);font-weight:700;font-size:14px;letter-spacing:.06em}
+.hero h1{font-size:clamp(36px,6vw,62px);line-height:1.12;letter-spacing:-.045em;margin:18px 0 20px}
+.hero p{color:#B9C9BB;font-size:18px;line-height:1.6;margin:0;max-width:640px}
+.hero img{width:150px;height:200px;object-fit:cover;border-radius:6px;border:1px solid #4A6558}
+.btns{margin-top:30px;display:flex;gap:10px;flex-wrap:wrap}
+.btn{display:inline-block;padding:12px 18px;border-radius:999px;text-decoration:none;font-weight:700;font-size:15px}
+.btn.p{background:var(--lime);color:var(--gd)}
+.btn.s{border:1px solid #4A6558;color:#fff}
+.stats{border-radius:0 0 10px 10px;display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:-1px;background:var(--gd);color:#fff;border-top:1px solid #234536}
+.stats div{padding:22px 24px;border-right:1px solid #234536}
+.stats div:last-child{border-right:0}
+.stats b{display:block;font-size:30px;letter-spacing:-.03em;color:var(--lime)}
+.stats span{font-size:13px;color:#B9C9BB}
+section{padding:72px 0;border-bottom:1px solid var(--line)}
+.sec-k{color:var(--g);font-weight:700;font-size:14px;letter-spacing:.06em}
+h2{font-size:clamp(28px,4vw,40px);letter-spacing:-.04em;line-height:1.2;margin:12px 0 14px}
+.lead{color:var(--mute);font-size:17px;line-height:1.6;margin:0 0 30px;max-width:720px}
+.chartbox{background:#fff;border:1px solid var(--line);border-radius:10px;padding:22px}
+.filters{display:flex;gap:8px;margin-bottom:16px;flex-wrap:wrap}
+.filters button{border:1px solid var(--line);background:var(--cream);padding:7px 14px;border-radius:999px;font:inherit;font-size:14px;cursor:pointer;color:var(--gd)}
+.filters button.on{background:var(--g);border-color:var(--g);color:#fff}
+.bar{display:grid;grid-template-columns:56px 330px 1fr;gap:12px;align-items:center;padding:7px 0;border-top:1px solid #EEF0EA;font-size:14px}
+.bar .d{color:var(--g);font-weight:700}
+.bar .n{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;order:1}.track{order:2}
+.track{position:relative;height:22px;background:var(--pale);border-radius:4px}
+.fill{position:absolute;left:0;top:0;bottom:0;background:var(--g);border-radius:4px;transition:width .5s}
+.fill.hl{background:#7FA56B}
+.val{position:absolute;right:8px;top:2px;font-size:12px;font-weight:700}
+.bar.hide{display:none}
+.note{font-size:12.5px;color:var(--mute);margin-top:14px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px}.grid2>*{min-width:0}
+.card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:24px}
+.card h3{margin:0 0 6px;font-size:20px;letter-spacing:-.03em}
+.card .tag{font-size:13px;color:var(--g);font-weight:700}
+.card p{font-size:15.5px;line-height:1.6;color:#2C3B34;margin:10px 0 0}
+.cmp{display:flex;gap:12px;margin-top:16px}
+.cmp div{flex:1;background:var(--pale);border-radius:8px;padding:14px}
+.cmp b{display:block;font-size:28px;color:var(--g);letter-spacing:-.03em}
+.cmp span{font-size:13px;color:var(--mute)}
+.card img{width:100%;max-height:300px;object-fit:cover;object-position:top;border-radius:6px;margin-top:14px;display:block;border:1px solid var(--line)}
+.tl{list-style:none;padding:0;margin:0}
+.tl li{display:grid;grid-template-columns:150px 1fr;gap:20px;padding:18px 0;border-top:1px solid var(--line)}
+.tl .when{color:var(--g);font-weight:700;font-size:14px}
+.tl h3{margin:0 0 4px;font-size:19px}
+.tl p{margin:4px 0 0;color:#2C3B34;font-size:15px;line-height:1.6}
+.flow{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:0 0 26px}.flow span{background:var(--pale);color:var(--g);font-weight:700;font-size:14px;padding:8px 12px;border-radius:999px}.flow i{color:var(--mute);font-style:normal}
+.log{border-top:1px solid var(--line)}.log .row{display:grid;grid-template-columns:130px 1fr;gap:24px;padding:22px 0;border-bottom:1px solid var(--line)}.log .d{color:var(--g);font-weight:700}.log b{font-size:19px;letter-spacing:-.02em}.log p{margin:8px 0 0;font-size:15.5px;line-height:1.6;color:#2C3B34}.log em{font-style:normal;font-weight:700;color:var(--g);margin-right:8px}
+@media(max-width:760px){.log .row{grid-template-columns:1fr;gap:6px}}
+footer{background:var(--gd);color:#B9C9BB;padding:56px 0}
+footer h2{color:#fff}
+footer a{color:var(--lime)}
+@media(max-width:760px){
+ .hero .wrap{grid-template-columns:1fr}.hero img{width:110px;height:146px;order:-1}
+ .stats{grid-template-columns:1fr 1fr}.stats div:nth-child(2){border-right:0}.stats div{border-bottom:1px solid #234536}
+ .grid2{grid-template-columns:1fr}.cmp b{font-size:22px}.card{padding:18px}.wrap{padding:0 18px}
+ .bar{grid-template-columns:48px 1fr;}.bar .n{grid-column:1/-1;order:-1;white-space:normal}
+ .tl li{grid-template-columns:1fr;gap:4px}
+ nav .links a:not(:last-child){display:none}
+}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><b>김형준</b><div class="links"><a href="#crm">CRM 가설</a><a href="#cases">출시</a><a href="#build">만든 것</a><a href="#career">경력</a><a href="mailto:hjunkim7@naver.com">연락</a></div></div></nav>
+
+<header class="hero"><div class="wrap">
+ <div>
+  <div class="kicker">DATA MARKETER / PAYMENT SERVICE</div>
+  <h1>고객군을 나누고, 보내고,<br>전환으로 확인합니다</h1>
+  <p>티머니 전략마케팅팀에서 결제 서비스 출시와 이용 활성화를 맡고 있습니다. 데이터팀과 고객군을 정의하고, 카카오 브랜드메시지를 직접 기획해 보내고, 클릭과 실제 이용을 나눠서 봅니다.</p>
+  <div class="btns"><a class="btn p" href="mailto:hjunkim7@naver.com?subject=%EC%9D%B4%EB%A0%A5%EC%84%9C%20%EC%9A%94%EC%B2%AD">이력서 요청</a><a class="btn s" href="https://github.com/hjunkim7">GitHub</a><a class="btn s" href="mailto:hjunkim7@naver.com">hjunkim7@naver.com</a></div>
+ </div>
+ <img src="me.jpg" alt="김형준">
+</div></header>
+<div class="stats wrap" style="padding:0;max-width:1080px">
+ <div><b>8회</b><span>2026 CRM 발송</span></div>
+ <div><b>13개</b><span>고객군별 메시지</span></div>
+ <div><b>4개</b><span>고객군 기준 (이탈, 잠재 이탈, 신규, 미결제)</span></div>
+ <div><b>2개</b><span>서비스 (K-패스, 태그리스)</span></div>
+</div>
+
+<section id="crm"><div class="wrap">
+ <div class="sec-k">01 / CRM LOG</div>
+ <h2>가설을 세우고, 보내고, 이용으로 확인한 기록</h2>
+ <p class="lead">2026년에 직접 기획하고 발송한 카카오 브랜드메시지입니다. 회사 내부 수치는 공개하지 않고, 어떤 가설로 보냈고 무엇을 배웠는지만 적었습니다.</p>
+ <div class="flow"><span>고객군 정의</span><i>→</i><span>가설</span><i>→</i><span>혜택과 문구</span><i>→</i><span>발송</span><i>→</i><span>클릭 집계</span><i>→</i><span>실제 이용 확인</span><i>→</i><span>다음 고객군 조정</span></div>
+ <div class="log">
+  <div class="row"><div class="d">2026.01</div><div><b>K-패스 | 손실로 말하기</b><p><em>가설</em> 혜택을 얻는 것보다 놓치는 것으로 말하면 등록이 빨라진다.</p><p><em>한 것</em> "지금 안 찍으면 5천원 손해" 문구로 활성화 메시지 발송.</p><p><em>배운 것</em> 그해 보낸 K-패스 메시지 가운데 반응이 가장 높았음.</p></div></div>
+  <div class="row"><div class="d">2026.02</div><div><b>K-패스 | 이용 단계별로 나누기</b><p><em>가설</em> 같은 혜택이라도 카드를 이미 만든 고객과 아직 안 만든 고객은 막힌 지점이 다르다.</p><p><em>한 것</em> 같은 날 같은 프로모션을 "발급 후 결제 이력 없음"과 "미발급, 만 19~49세 헤비 이용자"로 나눠 발송.</p><p><em>배운 것</em> 발급 후 미결제 고객군의 반응이 뚜렷하게 높았음. 남은 단계가 하나뿐인 고객일수록 혜택 알림에 잘 움직인다는 가설과 맞았음.</p></div></div>
+  <div class="row"><div class="d">2026.05 ~ 09</div><div><b>태그리스 | 혜택과 이용 방법 같이 알리기</b><p><em>가설</em> 새 결제 방식은 혜택만으로는 부족하고, 어디서 어떻게 쓰는지까지 알려야 첫 이용으로 넘어간다.</p><p><em>한 것</em> 기후동행카드 연동 출시, 인천 지하철, 서울버스 적립 프로모션마다 지역과 노선을 앞세운 메시지 발송.</p><p><em>배운 것</em> 출시 소식을 담은 기후동행카드 메시지의 반응이 가장 높았음. 새 소식이 있을 때 고객이 더 움직였음.</p></div></div>
+  <div class="row"><div class="d">2026.11</div><div><b>태그리스 | 이탈, 잠재 이탈, 신규</b><p><em>가설</em> 한 번 써 본 고객은 혜택을 다시 알리면 돌아오고, 신규 고객은 이용 방법 안내가 먼저 필요하다.</p><p><em>한 것</em> 데이터팀과 고객군 기준을 정의해 인천과 9호선에서 고객군별로 따로 발송. 클릭과 별도로 발송 후 2일 안의 실제 이용을 추출해 확인.</p><p><em>배운 것</em> 이탈, 잠재 이탈 고객군이 신규보다 꾸준히 높게 반응. 다음에 해 볼 실험: 신규 고객에게 혜택 문구와 이용 방법 안내를 나눠 보내기.</p></div></div>
+ </div>
+</div></section>
+
+<section id="cases"><div class="wrap">
+ <div class="sec-k">02 / CASES</div>
+ <h2>출시와 캠페인</h2>
+ <p class="lead">새 결제 서비스를 알리고, 현장과 매체에서 첫 이용으로 이어지게 한 일입니다.</p>
+ <div class="grid2">
+      <div class="card"><div class="tag">출시 | 2025.05 인천, 2026.07 9호선</div><h3>태그리스 출시와 현장 안내</h3><p>인천 지하철 전 역사 확대와 9호선 1단계 25개 역사 출시 마케팅을 맡았습니다. 역사별 안내물을 조율하고, 출시 뒤에는 적립 단가를 단계별로 조정하며 참여와 지급 비용, 노선별 반복 이용을 관리했습니다.</p><img src="incheon.jpg" alt="인천 지하철 태그리스 출시 공식 이미지"></div>
+  <div class="card"><div class="tag">브랜드 캠페인</div><h3>Apple Pay 티머니, 모두의 티머니</h3><p>Apple Pay 티머니 출시(2025.07) 때 버스 래핑과 차내 LCD 등 교통 매체 조합을 기획했습니다. ‘모두의 티머니’ 캠페인은 에피 출품 자료를 쓰고 성과를 정리했고, 2026년 에피어워드 코리아 동상을 받았습니다(팀).</p><p>외국인이 해외 발행 카드로 모바일티머니를 충전하는 방법을 영어 콘텐츠로 기획했습니다.</p></div>
+ </div>
+</div></section>
+
+<section id="build"><div class="wrap">
+ <div class="sec-k">03 / BUILD</div>
+ <h2>직접 만든 것</h2>
+ <p class="lead">퇴근 후에는 AI 코딩 에이전트와 함께 서비스를 직접 만들고 운영합니다.</p>
+ <div class="grid2">
+  <div class="card"><div class="tag">2026.12 | 1인 사이드 프로젝트</div><h3>WakeVeil, 잠긴 척하는 Mac</h3><p>Mac을 잠그면 AI 에이전트 작업이 멈추는 문제를 풀려고 만든 화면 가림 앱입니다. 맥과 윈도우 앱, 소개 사이트를 만들어 베타로 공개했고, 무료 기본과 한 번 결제($4.99) 가격 구조를 설계했습니다.</p><p><a href="https://wakeveil.com">wakeveil.com ↗</a></p><img src="wakeveil.jpg" alt="WakeVeil 사이트"></div>
+  <div class="card"><div class="tag">인스타그램 | @archidogam</div><h3>건축도감</h3><p>해외 건축가 인터뷰에서 핵심 발언을 골라 한국어 자막 숏폼으로 편집합니다. 건축가별 시리즈로 운영하고, 답사 지도와 연결했습니다.</p><p><a href="https://www.instagram.com/archidogam/">@archidogam ↗</a></p><img src="archi.jpg" alt="건축도감 릴스"></div>
+ </div>
+</div></section>
+
+<section id="career"><div class="wrap">
+ <div class="sec-k">04 / CAREER</div>
+ <h2>경력</h2>
+ <ul class="tl">
+  <li><div class="when">2024.06 – 현재</div><div><h3>티머니 전략마케팅팀 매니저</h3><p>태그리스, K-패스, Apple Pay 티머니 출시와 이용 활성화. 고객군별 CRM, 적립 프로모션 지표 관리, 판매촉진비 예산 근거 작성.</p></div></li>
+  <li><div class="when">2024.03 – 2024.06</div><div><h3>LG마그나이파워트레인 상품기획팀</h3><p>경쟁사 인버터 원가 벤치마킹, BOM 기반 단가 검토, 혼다 RFQ 가격 산정 지원.</p></div></li>
+  <li><div class="when">2020.03 – 2022.12</div><div><h3>져니썸 공동창업자 겸 CEO</h3><p>링크 저장과 추천 앱 MVP 기획, 사용자 확보 캠페인 운영.</p></div></li>
+  <li><div class="when">2019.01 – 2020.03</div><div><h3>Freent 공동창업자 겸 COO</h3><p>광고 기반 무료 인쇄 서비스 출시, 광고주와 운영 파트너 관리.</p></div></li>
+  <li><div class="when">학력</div><div><h3>고려대학교 경영학 석사, 비즈니스 애널리틱스</h3><p>LG CNS 엔트루컨설팅 협업 캡스톤(이차전지 3개년 수요 예측). Google Analytics(GAIQ), Python과 R 데이터 분석.</p></div></li>
+ </ul>
+</div></section>
+
+<footer><div class="wrap">
+ <h2>함께 일하고 싶다면</h2>
+ <p><a href="mailto:hjunkim7@naver.com">hjunkim7@naver.com</a> &nbsp;|&nbsp; <a href="https://github.com/hjunkim7">github.com/hjunkim7</a></p>
+ <p style="font-size:13px;margin-top:28px">© 2026 김형준</p>
+</div></footer>
+
+
+</body>
+</html>
